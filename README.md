@@ -6,7 +6,7 @@
 <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=22&duration=3000&pause=800&color=F75311&center=true&vCenter=true&repeat=true&width=720&lines=%3E+Full-Stack+Developer+from+Tamil+Nadu;%3E+React+%2B+TypeScript+%7C+Micro-Frontends;%3E+Python+%7C+Node.js;%3E+Building+with+LLMs%2C+Agents+and+MCP;%3E+2027+Goal%3A+AI+FDE+%F0%9F%9A%80" alt="Typing SVG" /></a>
 
 <br>
-
+<a href="https://buymeacoffee.com/giridharans1729"><img src="https://img.shields.io/badge/Sponsor-000000?style=for-the-badge&logo=githubsponsors&logoColor=F75311" alt="Sponsor" /></a>
 <a href="https://giridharans.vercel.app"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=F75311" alt="Portfolio" /></a>
 <a href="https://www.linkedin.com/in/giridharans1729/"><img src="https://img.shields.io/badge/LinkedIn-000000?style=for-the-badge&logo=linkedin&logoColor=F75311" alt="LinkedIn" /></a>
 <a href="mailto:giridharans1729@gmail.com"><img src="https://img.shields.io/badge/Gmail-000000?style=for-the-badge&logo=gmail&logoColor=F75311" alt="Gmail" /></a>
@@ -231,7 +231,8 @@ Reusable UPI QR generator for GPay, PhonePe, Paytm and more.
 <br>
 
 <div align="center">
-<img src="https://raw.githubusercontent.com/GiridharanS1729/GiridharanS1729/output/snake.svg" alt="Snake animation" />
+  <img src="https://raw.githubusercontent.com/GiridharanS1729/GiridharanS1729/output/snake-dark.svg#gh-dark-mode-only" alt="Snake animation" />
+  <img src="https://raw.githubusercontent.com/GiridharanS1729/GiridharanS1729/output/snake.svg#gh-light-mode-only" alt="Snake animation" />
 </div>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:FFA726,50:C2410C,100:000000&height=140&section=footer&text=Thanks%20for%20visiting!&fontSize=22&fontColor=ffffff&stroke=000000&strokeWidth=2&fontAlignY=70" width="100%" />
