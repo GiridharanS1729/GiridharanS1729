@@ -234,11 +234,7 @@ Reusable UPI QR generator for GPay, PhonePe, Paytm and more.
 <br>
 
 <div align="center">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/GiridharanS1729/GiridharanS1729/output/github-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/GiridharanS1729/GiridharanS1729/output/github-snake.svg" />
-  <img alt="Snake animation" src="https://raw.githubusercontent.com/GiridharanS1729/GiridharanS1729/output/snake.svg" />
-</picture>
+<img src="https://raw.githubusercontent.com/GiridharanS1729/GiridharanS1729/output/snake.svg" alt="Snake animation" />
 </div>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:FFA726,50:C2410C,100:000000&height=140&section=footer&text=Thanks%20for%20visiting!&fontSize=22&fontColor=ffffff&stroke=000000&strokeWidth=2&fontAlignY=70" width="100%" />
