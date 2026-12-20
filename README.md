@@ -3,7 +3,7 @@
 
 <div align="center">
 
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=22&duration=3000&pause=800&color=F75311&center=true&vCenter=true&repeat=true&width=720&lines=%3E+Full-Stack+Developer+from+Tamil+Nadu;%3E+React+%2B+TypeScript+%7C+Micro-Frontends;%3E+Java+%7C+Spring+Boot+%7C+Node.js;%3E+Building+with+LLMs%2C+Agents+and+MCP;%3E+2027+Goal%3A+AI+FDE+%F0%9F%9A%80" alt="Typing SVG" /></a>
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=22&duration=3000&pause=800&color=F75311&center=true&vCenter=true&repeat=true&width=720&lines=%3E+Full-Stack+Developer+from+Tamil+Nadu;%3E+React+%2B+TypeScript+%7C+Micro-Frontends;%3E+Python+%7C+Node.js;%3E+Building+with+LLMs%2C+Agents+and+MCP;%3E+2027+Goal%3A+AI+FDE+%F0%9F%9A%80" alt="Typing SVG" /></a>
 
 <br>
 
@@ -22,9 +22,6 @@
 </div>
 
 <br>
-
-![MasterHead](./assets/main.gif)
-
 <!-- ================================ ABOUT ================================ -->
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:000000,60:F75311,100:FFA726&height=55&section=header&text=%E2%9A%A1%20About%20Me&fontSize=26&fontColor=ffffff&fontAlign=12&fontAlignY=55" width="100%"/>
 
@@ -32,13 +29,13 @@
 <tr>
 <td width="62%" valign="top">
 
-<img src="./assets/About_Me.gif" width="26px"> &nbsp;I build production web apps end to end: **React micro-frontends**, design-system UI kits, Java and Node backends. Now moving into **AI engineering** - wiring LLMs, agents and MCP tools into real products for real customers.
+<img src="./assets/About_Me.gif" width="26px"> &nbsp;I build production web apps end to end: **React micro-frontends**, design-system UI kits, Python and Node backends. Now moving into **AI engineering** - wiring LLMs, agents and MCP tools into real products for real customers.
 
 - 💼 **Software Engineer** @ [Codemagen Innovations](https://codemagen.com/), Bangalore
-- 📦 Published **2 VS Code extensions** + **npm packages**
+- 📦 Published **2 VS Code extensions** + **2 npm packages**
 - 🔭 React + TypeScript micro-frontends (Module Federation) and UI kits
 - 🤖 Building with **LLMs, AI agents and MCP**
-- ☕ Backend with **Java Spring Boot** and **Node.js**
+- ☕ Backend with **Python** and **Node.js**
 - ⚡ Fun fact: in JavaScript, `[] == ![]` is `true` 🤣
 
 </td>
